@@ -156,7 +156,7 @@ If you want to see the device on the maps and to control your device ask Tim
 Here are some examples of connecting various sensors to the Wio Board, for your reference:
 Wio-node with light sensor and LED bar
 
-![](https://github.com/benscott1994/UKOUGIoT_JAVA/blob/master/xxxx.png)
+![](https://github.com/benscott1994/UKOUGIoT_JAVA/blob/master/xxxxx.png)
 
 Wio-node with temperature sensor and a buzzer
 

@@ -1,4 +1,4 @@
-There are 4 links on the right section:
+There are 3 links on the right section:
 
 Introduction
 This is a general introduction to this IoT workshop. All participants are welcome to read it and get some background information.

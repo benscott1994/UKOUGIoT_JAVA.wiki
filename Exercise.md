@@ -85,21 +85,14 @@ Please verify location is set to the default Wio server, and change access_token
 
 ![](https://github.com/benscott1994/UKOUGIoT_JAVA/blob/master/xx.png)
 
+Come and talk to a host at this point to copy across the correct provisioning file.
+
 6.	Complete the Java program to be able to read the light sensor and make the buzzer sound.
 6.1.	From the USB – take the relevant collateral
-6.1.1.	JDeveloper/Eclipse (No need to take this if you already have it along with Maven)
-6.1.1.1.	Linux
-6.1.1.2.	Windows
-6.1.1.3.	Mac
-6.1.2.	JDK 1.8
-6.1.2.1.	Linux
-6.1.2.2.	Windows
-6.1.2.3.	Mac
-6.1.3.	OracleWioIoT.tar
-6.1.3.1.	All contents
-6.1.4.	WioTruststore.jks
-6.1.4.1.	Security provisions/files
-
+6.1.1.	Eclipse
+6.1.2.	OracleWioIoT.tar
+6.1.2.1.	All contents
+6.1.3.	WioTruststore.jks
 
 
 7.	We have stripped out some of the contents of the java leaving you with a skeleton program. This is where we want you to complete some tasks to ensure there is communication between the devices and our IoT cloud service.
@@ -129,16 +122,16 @@ Run the WioConnectivityTest.java file to make sure a luminance value and buzzer 
 9.	Device communicating with Oracle IoTCS
 
 9.1.	Edit the run configurations for the java file you want to run with the IoT CS.
-9.2.	Edit your host file and create an entry for the IOT service. i.e.
-129.146.149.140 iotserver
+9.1.1.	WioOracleIoTIntegrationComplete.java
+9.1.2.	Set arguments
+9.1.2.1.	Eg. /home/fn/Desktop/dev-UKOUG-XXX.provision UKOUG1
 
-9.3.	Put the WioTruststore.jks and Logging.properties in the folder you are running the ode from. We have chosen the root folder.
+9.2.	Put the WioTruststore.jks and Logging.properties in the folder you are running the ode from. We have chosen the root folder.
 
-9.4.	If you see errors about the Derby database being started by a different instance you should delete the persistence store directory. 
-
-Program Arguments: dev-Dublin-160.provision Dublin1 – Use your device number.
+Program Arguments: dev-UKOUG-200.provision UKOUG1 – Use your device number.
 
 VM Arguments: -Djava.util.logging.config.file=Logging.properties -Djavax.net.ssl.trustStore=WioTruststore.jks -Djavax.net.ssl.trustStorePassword=secret
+
  
 ![](https://github.com/benscott1994/UKOUGIoT_JAVA/blob/master/xxx.png)
 

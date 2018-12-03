@@ -122,8 +122,11 @@ Run the WioConnectivityTest.java file to make sure a luminance value and buzzer 
 9.	Device communicating with Oracle IoTCS
 
 9.1.	Edit the run configurations for the java file you want to run with the IoT CS.
+
 9.1.1.	WioOracleIoTIntegrationComplete.java
+
 9.1.2.	Set arguments
+
 9.1.2.1.	Eg. /home/fn/Desktop/dev-UKOUG-XXX.provision UKOUG1
 
 9.2.	Put the WioTruststore.jks and Logging.properties in the folder you are running the ode from. We have chosen the root folder.

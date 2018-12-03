@@ -72,6 +72,7 @@ You just used Wio App and its API page to interact with sensors and buzzer on th
 
 
 4.	Check configuration 
+
 4.1.	You need to have an access_token for running the program to access the board and connected sensors. Go to folder ‘OracleWioIoT-tgfordublin’, open wioConfig.json file.
 
 "location" : "https://us.wio.seeed.io/", 	
@@ -87,13 +88,6 @@ Please verify location is set to the default Wio server, and change access_token
 
 Come and talk to a host at this point to copy across the correct provisioning file.
 
-6.	Complete the Java program to be able to read the light sensor and make the buzzer sound.
-6.1.	From the USB – take the relevant collateral
-6.1.1.	Eclipse
-6.1.2.	OracleWioIoT.tar
-6.1.2.1.	All contents
-6.1.3.	WioTruststore.jks
-
 
 7.	We have stripped out some of the contents of the java leaving you with a skeleton program. This is where we want you to complete some tasks to ensure there is communication between the devices and our IoT cloud service.
 
@@ -102,18 +96,20 @@ Come and talk to a host at this point to copy across the correct provisioning fi
 8.	If not downloading from Git. If you come across a versioning error in the pom file. Make sure you read “Maven client library Packaging” to fix the problem.
 
 Have a look at WioConnectivityTest.java to familiarise yourself with how the code works.
+
 Run the WioConnectivityTest.java file to make sure a luminance value and buzzer sound is recorded
-8.1.	
+
 8.1.1.	You need to get the current luminance value, test it and sound the buzzer if it's too low. See the WioConnectivityTest for examples of how to do this
 
 8.2.	Replace the Buzzer with the LED Bar 
 
 8.3.	WioLuminanceToLEDSkeleton.java
+
 8.3.1.	Setup the WioStream, start it and use a Lambda to call the monitor.onWioEvent method when a "onWioEvent" is received. If you want call the logger to report the progress
 
 8.3.2.	You need to get the current luminance value, and send it to the LED Bar. Remember to replace the buzzer on the Wio Node with the LED bar *AND* update the firmware! Note - the luminance value is a float, but the LED bad takes an int (0 - 1023) You may want to have a delay if the updates are to frequent.
+ 
 
-7.4	WioOracleIoTIntegrationSkeleton.java 
 8.3.3.	Register for the Led Bar command that calls the processLedBarCmd command. A lambda is easiest, but you could use an anonymous inner class if you liked. (WioLabConstants has a constant of the appropriate name to use.)
 
 

@@ -134,19 +134,29 @@ VM Arguments: -Djava.util.logging.config.file=Logging.properties -Djavax.net.ssl
  
 ![](https://github.com/benscott1994/UKOUGIoT_JAVA/blob/master/xxx.png)
 
-9.5.	Optionally : https://iotserver:10443/ui
+9.5. log into oracle iot cloud
+
+ https://orabh.co.uk/ui
+
 Login: iot
+
 Password welcome1
 
 9.6.	Choose the Hamburger menu
+
 9.7.	Click Devices
+
 9.8.	Alerts and Messages
+
 9.8.1.	Messages will appear as they come in.
+
 If you want to see the device on the maps and to control your device ask Tim
+
 9.9.	Watch as if by magic your IoT device appears in the cloud!
 
 
 10.	Try other Sensors
+
 10.1.	By now, you have completed all exercises for the workshop session. If you like, you can continue to try the Temperature & Humidity sensor and LED bar. Just follow with Exercise #2, replacing Light sensor with Temperature & Humidity sensor, replacing buzzer with LED bar.
 
 Here are some examples of connecting various sensors to the Wio Board, for your reference:
@@ -159,6 +169,7 @@ Wio-node with temperature sensor and a buzzer
 ![](https://github.com/benscott1994/UKOUGIoT_JAVA/blob/master/xxxxxx.png)
 
 11.	Go home and try more
+
 11.1.	When you get home, the Wio Node device no longer has access to the WiFi network you used at IoT Workshop, so you need to follow this setup instruction - Getting Started, to set your home WiFi network SSID and password to Wio Node device, so it can connect to Internet.  Also you can use the Wio Global server, instead of the Customize server used in the IoT Workshop. You need sign up an account on the Global server, add your device to your account. Please just follow Getting Started guide, from step 1 to step 5. You can replace the Grove LED used in the guide, with LED bar we supplied.
 
 
